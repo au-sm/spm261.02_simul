@@ -929,9 +929,19 @@
     },
     "18": {
       "ticket_revenue": 1032599,
-      "sponsorship_revenue": 0,
+      "sponsorship_revenue": 3000000,
       "tv_revenue": 800000,
-      "sponsors_owned": [],
+      "sponsors_owned": [
+        {
+          "category": "Airline",
+          "sponsor": "Emirates",
+          "mode": "live",
+          "outcome": "accepted",
+          "final_revenue": 3000000,
+          "final_clause": "strict",
+          "sponsor_rep_team_id": null
+        }
+      ],
       "local_tv_revenue": 540000
     },
     "19": {
