@@ -443,6 +443,54 @@
    "treatment": "sports_science",
    "submitted_at": "2026-11-19T17:27:14.632Z",
    "cost": 125000
+  },
+  {
+   "id": "4|8|360|2026-11-24T13:58:44.526Z",
+   "team_id": "4",
+   "round": 8,
+   "player_id": "360",
+   "player_name": "Mateo Ivanov",
+   "treatment": "rehab_elite",
+   "submitted_at": "2026-11-24T13:58:44.526Z",
+   "injured_until_before": 10,
+   "injured_until_after": 7,
+   "cost": 375000
+  },
+  {
+   "id": "4|8|268|2026-11-24T13:59:05.969Z",
+   "team_id": "4",
+   "round": 8,
+   "player_id": "268",
+   "player_name": "Pavel Berg",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-11-24T13:59:05.969Z",
+   "injured_until_before": 9,
+   "injured_until_after": 8,
+   "cost": 75000
+  },
+  {
+   "id": "4|8|65|2026-11-24T13:59:18.018Z",
+   "team_id": "4",
+   "round": 8,
+   "player_id": "65",
+   "player_name": "Kenji Berg",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-11-24T13:59:18.018Z",
+   "injured_until_before": 9,
+   "injured_until_after": 8,
+   "cost": 75000
+  },
+  {
+   "id": "19|8|175|2026-11-24T18:01:13.612Z",
+   "team_id": "19",
+   "round": 8,
+   "player_id": "175",
+   "player_name": "Adrian Horvat",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-11-24T18:01:13.612Z",
+   "injured_until_before": 10,
+   "injured_until_after": 9,
+   "cost": 75000
   }
  ],
  "voided": [],
@@ -457,8 +505,8 @@
   "12": 950000,
   "17": 1500000,
   "7": 125000,
-  "4": 50000,
-  "19": 150000,
+  "4": 575000,
+  "19": 225000,
   "1": 50000
  },
  "boosts": {
@@ -544,6 +592,9 @@
   "8": {
    "192": {
     "levels": 2
+   },
+   "360": {
+    "set": "Average"
    }
   }
  }
