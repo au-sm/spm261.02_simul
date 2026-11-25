@@ -491,6 +491,26 @@
    "injured_until_before": 10,
    "injured_until_after": 9,
    "cost": 75000
+  },
+  {
+   "id": "11|8|40|2026-11-25T03:38:11.443Z",
+   "team_id": "11",
+   "round": 8,
+   "player_id": "40",
+   "player_name": "Tariq Osei",
+   "treatment": "sports_science",
+   "submitted_at": "2026-11-25T03:38:11.443Z",
+   "cost": 125000
+  },
+  {
+   "id": "11|8|80|2026-11-25T03:38:53.804Z",
+   "team_id": "11",
+   "round": 8,
+   "player_id": "80",
+   "player_name": "Jonas Petrov",
+   "treatment": "sports_science",
+   "submitted_at": "2026-11-25T03:38:53.804Z",
+   "cost": 125000
   }
  ],
  "voided": [],
@@ -498,7 +518,7 @@
   "2": 250000,
   "6": 625000,
   "16": 150000,
-  "11": 775000,
+  "11": 1025000,
   "5": 75000,
   "8": 75000,
   "10": 275000,
@@ -595,6 +615,12 @@
    },
    "360": {
     "set": "Average"
+   },
+   "40": {
+    "levels": 2
+   },
+   "80": {
+    "levels": 2
    }
   }
  }
