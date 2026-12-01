@@ -511,6 +511,28 @@
    "treatment": "sports_science",
    "submitted_at": "2026-11-25T03:38:53.804Z",
    "cost": 125000
+  },
+  {
+   "id": "11|9|192|2026-12-01T17:33:30.255Z",
+   "team_id": "11",
+   "round": 9,
+   "player_id": "192",
+   "player_name": "Nikolai Horvat",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-01T17:33:30.255Z",
+   "cost": 125000
+  },
+  {
+   "id": "1|9|198|2026-12-01T17:51:53.520Z",
+   "team_id": "1",
+   "round": 9,
+   "player_id": "198",
+   "player_name": "Marco Mensah",
+   "treatment": "rehab_accelerated",
+   "submitted_at": "2026-12-01T17:51:53.520Z",
+   "injured_until_before": 10,
+   "injured_until_after": 8,
+   "cost": 200000
   }
  ],
  "voided": [],
@@ -518,7 +540,7 @@
   "2": 250000,
   "6": 625000,
   "16": 150000,
-  "11": 1025000,
+  "11": 1150000,
   "5": 75000,
   "8": 75000,
   "10": 275000,
@@ -527,7 +549,7 @@
   "7": 125000,
   "4": 575000,
   "19": 225000,
-  "1": 50000
+  "1": 250000
  },
  "boosts": {
   "3": {
@@ -620,6 +642,11 @@
     "levels": 2
    },
    "80": {
+    "levels": 2
+   }
+  },
+  "9": {
+   "192": {
     "levels": 2
    }
   }
