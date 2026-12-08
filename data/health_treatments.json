@@ -533,6 +533,180 @@
    "injured_until_before": 10,
    "injured_until_after": 8,
    "cost": 200000
+  },
+  {
+   "id": "11|10|210|2026-12-08T17:44:24.569Z",
+   "team_id": "11",
+   "round": 10,
+   "player_id": "210",
+   "player_name": "Yusuf Braga",
+   "treatment": "rehab_elite",
+   "submitted_at": "2026-12-08T17:44:24.569Z",
+   "injured_until_before": 12,
+   "injured_until_after": 9,
+   "cost": 375000
+  },
+  {
+   "id": "11|10|73|2026-12-08T17:44:36.796Z",
+   "team_id": "11",
+   "round": 10,
+   "player_id": "73",
+   "player_name": "Kai Sokol",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-12-08T17:44:36.796Z",
+   "injured_until_before": 11,
+   "injured_until_after": 10,
+   "cost": 75000
+  },
+  {
+   "id": "5|10|256|2026-12-08T17:44:59.055Z",
+   "team_id": "5",
+   "round": 10,
+   "player_id": "256",
+   "player_name": "Amara Nowak",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-12-08T17:44:59.055Z",
+   "injured_until_before": 11,
+   "injured_until_after": 10,
+   "cost": 75000
+  },
+  {
+   "id": "11|10|369|2026-12-08T17:45:03.671Z",
+   "team_id": "11",
+   "round": 10,
+   "player_id": "369",
+   "player_name": "Tobias Petrov",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-12-08T17:45:03.671Z",
+   "injured_until_before": 11,
+   "injured_until_after": 10,
+   "cost": 75000
+  },
+  {
+   "id": "5|10|29|2026-12-08T17:45:14.929Z",
+   "team_id": "5",
+   "round": 10,
+   "player_id": "29",
+   "player_name": "Lars Almeida",
+   "treatment": "rehab_accelerated",
+   "submitted_at": "2026-12-08T17:45:14.929Z",
+   "injured_until_before": 12,
+   "injured_until_after": 10,
+   "cost": 200000
+  },
+  {
+   "id": "5|10|158|2026-12-08T17:45:34.611Z",
+   "team_id": "5",
+   "round": 10,
+   "player_id": "158",
+   "player_name": "Rui Novak",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-12-08T17:45:34.611Z",
+   "injured_until_before": 10,
+   "injured_until_after": 9,
+   "cost": 75000
+  },
+  {
+   "id": "11|10|171|2026-12-08T17:45:45.551Z",
+   "team_id": "11",
+   "round": 10,
+   "player_id": "171",
+   "player_name": "Cesar Moreno",
+   "treatment": "rehab_elite",
+   "submitted_at": "2026-12-08T17:45:45.551Z",
+   "injured_until_before": 10,
+   "injured_until_after": 9,
+   "cost": 375000
+  },
+  {
+   "id": "17|10|387|2026-12-08T17:45:47.151Z",
+   "team_id": "17",
+   "round": 10,
+   "player_id": "387",
+   "player_name": "Radek Bauer",
+   "treatment": "rehab_accelerated",
+   "submitted_at": "2026-12-08T17:45:47.151Z",
+   "injured_until_before": 12,
+   "injured_until_after": 10,
+   "cost": 200000
+  },
+  {
+   "id": "17|10|43|2026-12-08T17:46:00.170Z",
+   "team_id": "17",
+   "round": 10,
+   "player_id": "43",
+   "player_name": "Youssef Vidal",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-12-08T17:46:00.170Z",
+   "injured_until_before": 11,
+   "injured_until_after": 10,
+   "cost": 75000
+  },
+  {
+   "id": "17|10|60|2026-12-08T17:46:10.520Z",
+   "team_id": "17",
+   "round": 10,
+   "player_id": "60",
+   "player_name": "Yusuf Haddad",
+   "treatment": "rehab_standard",
+   "submitted_at": "2026-12-08T17:46:10.520Z",
+   "injured_until_before": 11,
+   "injured_until_after": 10,
+   "cost": 75000
+  },
+  {
+   "id": "17|10|197|2026-12-08T17:46:19.767Z",
+   "team_id": "17",
+   "round": 10,
+   "player_id": "197",
+   "player_name": "Kai Adeyemi",
+   "treatment": "recovery",
+   "submitted_at": "2026-12-08T17:46:19.767Z",
+   "cost": 50000
+  },
+  {
+   "id": "4|10|130|2026-12-08T17:51:07.708Z",
+   "team_id": "4",
+   "round": 10,
+   "player_id": "130",
+   "player_name": "Adrian Sokol",
+   "treatment": "rehab_elite",
+   "submitted_at": "2026-12-08T17:51:07.708Z",
+   "injured_until_before": 12,
+   "injured_until_after": 9,
+   "cost": 375000
+  },
+  {
+   "id": "4|10|338|2026-12-08T17:51:36.101Z",
+   "team_id": "4",
+   "round": 10,
+   "player_id": "338",
+   "player_name": "Tariq Malik",
+   "treatment": "rehab_elite",
+   "submitted_at": "2026-12-08T17:51:36.101Z",
+   "injured_until_before": 10,
+   "injured_until_after": 9,
+   "cost": 375000
+  },
+  {
+   "id": "4|10|3|2026-12-08T17:52:10.873Z",
+   "team_id": "4",
+   "round": 10,
+   "player_id": "3",
+   "player_name": "Kofi Diallo",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-08T17:52:10.873Z",
+   "cost": 125000
+  },
+  {
+   "id": "4|10|65|2026-12-08T17:52:55.770Z",
+   "team_id": "4",
+   "round": 10,
+   "player_id": "65",
+   "player_name": "Kenji Berg",
+   "treatment": "sports_science",
+   "submitted_at": "2026-12-08T17:52:55.770Z",
+   "cost": 125000
   }
  ],
  "voided": [],
@@ -540,14 +714,14 @@
   "2": 250000,
   "6": 625000,
   "16": 150000,
-  "11": 1150000,
-  "5": 75000,
+  "11": 2050000,
+  "5": 425000,
   "8": 75000,
   "10": 275000,
   "12": 950000,
-  "17": 1500000,
+  "17": 1900000,
   "7": 125000,
-  "4": 575000,
+  "4": 1575000,
   "19": 225000,
   "1": 250000
  },
@@ -647,6 +821,29 @@
   },
   "9": {
    "192": {
+    "levels": 2
+   }
+  },
+  "10": {
+   "210": {
+    "set": "Average"
+   },
+   "171": {
+    "set": "Average"
+   },
+   "197": {
+    "levels": 1
+   },
+   "130": {
+    "set": "Average"
+   },
+   "338": {
+    "set": "Average"
+   },
+   "3": {
+    "levels": 2
+   },
+   "65": {
     "levels": 2
    }
   }
